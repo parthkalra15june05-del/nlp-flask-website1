@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NLP App | Profile</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #ff6f61;
+      color: #fff;
+      text-align: center;
+      padding: 1.2rem;
+      font-size: 20px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    .card a {
+      display: inline-block;
+      text-decoration: none;
+      background: #ff6f61;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: background 0.3s ease;
+      font-size: 14px;
+    }
+
+    .card a:hover {
+      background: #e85c50;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    Welcome to Your NLP App Dashboard
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h3>Named Entity Recognition (NER)</h3>
+      <a href="/ner">Go</a>
+    </div>
+    <div class="card">
+      <h3>Language Detection</h3>
+      <a href="/lang_detect">Go</a>
+    </div>
+    <div class="card">
+      <h3>Sentiment Analysis</h3>
+      <a href="/sentiment">Go</a>
+    </div>
+    <div class="card">
+      <h3>Summarization</h3>
+      <a href="/summarization">Go</a>
+    </div>
+    <div class="card">
+      <h3>Headline Finder</h3>
+      <a href="/headline">Go</a>
+    </div>
+    <div class="card">
+      <h3>Semantic Detection</h3>
+      <a href="/semantic">Go</a>
+    </div>
+    <div class="card">
+      <h3>Grammar Correction</h3>
+      <a href="/grammar_correction">Go</a>
+    </div>
+  </div>
+</body>
+</html>

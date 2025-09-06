@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grammar Correction</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+    }
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0px 8px 18px rgba(0,0,0,0.2);
+      width: 420px;
+      text-align: center;
+    }
+    h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+    label {
+      display: block;
+      text-align: left;
+      margin: 10px 0 5px;
+      font-weight: bold;
+      color: #444;
+    }
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+    textarea:focus {
+      border-color: #667eea;
+      outline: none;
+    }
+    input[type="submit"] {
+      background: #667eea;
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+      width: 100%;
+    }
+    input[type="submit"]:hover {
+      background: #5563c1;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Grammar Correction</h2>
+    <form method="post" action="/perform_grammar">
+      <label for="para">Enter your text:</label>
+      <textarea id="para" name="para" rows="6" placeholder="Paste or type your text here..."></textarea>
+
+      <input type="submit" value="Correct Grammar">
+    </form>
+          {% if result %}
+      <div class="results">
+        <h2>Results:</h2>
+        <div>{{ result }}</div>
+      </div>
+    {% endif %}
+  </div>
+</body>
+</html>

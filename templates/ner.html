@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NLP App | Named Entity Recognition</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #43cea2, #185a9d);
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      width: 100%;
+      max-width: 600px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    label {
+      float: left;
+      margin: 10px 0 5px;
+      color: #333;
+      font-size: 14px;
+    }
+
+    textarea {
+      width: 100%;
+      height: 150px;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      resize: none;
+      font-size: 14px;
+      outline: none;
+    }
+
+    textarea:focus {
+      border-color: #185a9d;
+      box-shadow: 0 0 5px rgba(24,90,157,0.4);
+    }
+
+    input[type="submit"] {
+      background: #185a9d;
+      color: #fff;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    input[type="submit"]:hover {
+      background: #104474;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Named Entity Recognition</h1>
+    <form action="/perform_ner" method="post">
+      <label for="para">Enter your text:</label>
+      <textarea name="para" id="para" placeholder="Type or paste your paragraph here..." required></textarea>
+      <input type="submit" value="Analyze">
+    </form>
+          {% if result %}
+      <div class="results">
+        <h2>Results:</h2>
+        <div>{{ result }}</div>
+      </div>
+    {% endif %}
+  </div>
+</body>
+</html>

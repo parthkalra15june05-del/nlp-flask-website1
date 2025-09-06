@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>NLP APP | Register</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    h3 {
+      margin-bottom: 20px;
+      color: #555;
+      font-weight: normal;
+    }
+
+    .message {
+      color: #e74c3c;
+      margin-bottom: 15px;
+      font-weight: bold;
+    }
+
+    label {
+      float: left;
+      margin: 10px 0 5px;
+      color: #333;
+      font-size: 14px;
+    }
+
+    input[type="text"], input[type="email"], input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    input:focus {
+      border-color: #2575fc;
+      box-shadow: 0 0 5px rgba(37,117,252,0.4);
+    }
+
+    input[type="submit"] {
+      width: 100%;
+      background: #2575fc;
+      color: #fff;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    input[type="submit"]:hover {
+      background: #1b5ed9;
+    }
+
+    .login {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .login a {
+      color: #2575fc;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .login a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>NLP App</h1>
+    <h3>Register</h3>
+
+    {% if message %}
+      <p class="message">{{ message }}</p>
+    {% endif %}
+
+    <form method="post" action="/perform_registration">
+      <label>Name</label>
+      <input type="text" name="user_ka_name" placeholder="Full name" required>
+
+      <label>Email</label>
+      <input type="email" name="user_ka_email" placeholder="Email address" required>
+
+      <label>Password</label>
+      <input type="password" name="user_ka_password" placeholder="Password" required>
+
+      <input type="submit" value="Register">
+    </form>
+
+    <p class="login">
+      Already have an account? <a href="/">Login</a>
+    </p>
+  </div>
+</body>
+</html>
